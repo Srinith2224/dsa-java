@@ -22,7 +22,7 @@
 //
 //            long sum1 = (long)nums.length*(nums.length +1)/2;
 //
-//            int sum2=0;
+//            long sum2=0;
 //            for(int i:nums){
 //                sum2 = sum2 +i;
 //            }
